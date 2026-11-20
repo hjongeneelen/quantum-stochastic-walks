@@ -134,7 +134,7 @@ def normalized_laplacian_matrix(adjacency: FloatArray) -> FloatArray:
     ``L_norm`` remains symmetric positive semidefinite with spectrum in ``[0, 2]``.
     """
     n = adjacency.shape[0]
-    degrees = np.sum(adjacency, axis=1, dtype=np.float64)
+    degrees = np.asarray(np.sum(adjacency, axis=1, dtype=np.float64), dtype=np.float64)
     active = degrees > 0.0
     inv_sqrt = np.zeros(n, dtype=np.float64)
     inv_sqrt[active] = 1.0 / np.sqrt(degrees[active])
@@ -148,7 +148,7 @@ def transition_matrix_column(adjacency: FloatArray) -> FloatArray:
 
     Columns corresponding to isolated vertices (degree 0) are zero vectors.
     """
-    degrees = np.sum(adjacency, axis=0, dtype=np.float64)
+    degrees = np.asarray(np.sum(adjacency, axis=0, dtype=np.float64), dtype=np.float64)
     inv_deg = np.zeros_like(degrees, dtype=np.float64)
     active = degrees > 0.0
     inv_deg[active] = 1.0 / degrees[active]
@@ -163,13 +163,13 @@ def transition_matrix_row(adjacency: FloatArray) -> FloatArray:
 def build_graph_operators(graph: nx.Graph) -> GraphOperators:
     """Build all canonical graph matrices for ``graph`` in a single pass."""
     adj = adjacency_matrix(graph)
-    degrees = np.sum(adj, axis=1, dtype=np.float64)
+    degrees = np.asarray(np.sum(adj, axis=1, dtype=np.float64), dtype=np.float64)
     deg_mat = np.diag(degrees)
     lap = deg_mat - adj
     l_norm = normalized_laplacian_matrix(adj)
     t_col = transition_matrix_column(adj)
     p_row = np.asarray(t_col.T, dtype=np.float64)
-    active = degrees > 0.0
+    active = np.asarray(degrees > 0.0, dtype=np.bool_)
     return GraphOperators(
         num_nodes=adj.shape[0],
         adjacency=adj,

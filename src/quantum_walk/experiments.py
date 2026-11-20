@@ -123,7 +123,9 @@ def _run_experiment_1(figures_dir: Path, seed: int) -> dict[str, Any]:
 
 
 def _run_experiment_2(figures_dir: Path, seed: int) -> dict[str, Any]:
-    epsilons = np.round(np.linspace(0.0, 1.0, 41, dtype=np.float64), 4)
+    epsilons = np.asarray(
+        np.round(np.linspace(0.0, 1.0, 41, dtype=np.float64), 4), dtype=np.float64
+    )
 
     g_er = erdos_renyi_graph(10, 0.5, seed=seed)
     rho0_er = density_matrix_from_ket(basis_state(10, 0))
