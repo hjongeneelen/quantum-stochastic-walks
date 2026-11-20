@@ -1,0 +1,151 @@
+{
+  "seed": 42,
+  "experiment_1_classical_vs_quantum": {
+    "figure": "figures/fig1_classical_vs_quantum_walk.png",
+    "num_nodes": 101,
+    "snapshot_time": 18.0,
+    "quantum_dispersion_slope": 1.0,
+    "quantum_dispersion_prefactor": 1.414214,
+    "classical_dispersion_slope": 0.5,
+    "classical_dispersion_prefactor": 1.414214,
+    "final_quantum_std": 25.455844,
+    "final_classical_std": 6.0,
+    "bessel_l1_error": 1.736e-10,
+    "reflecting_walk_node0_visits": 2322,
+    "reflecting_walk_node99_visits": 2477,
+    "reflecting_walk_node0_prob": 0.002901,
+    "reflecting_walk_node99_prob": 0.003095
+  },
+  "experiment_2_qsw_decoherence": {
+    "figure": "figures/fig2_qsw_decoherence_spectrum.png",
+    "er10_unitary_mean_hitting_time": 155.940807,
+    "er10_classical_mean_hitting_time": 40.279661,
+    "er10_optimal_epsilon": 0.15,
+    "er10_optimal_mean_hitting_time": 25.914813,
+    "er10_enaqt_speedup_vs_classical": 1.55431,
+    "er10_enaqt_speedup_vs_unitary": 6.017439,
+    "thesis5_unitary_mean_hitting_time": 43.278926,
+    "thesis5_classical_mean_hitting_time": 19.181818,
+    "thesis5_optimal_epsilon": 0.25,
+    "thesis5_optimal_mean_hitting_time": 14.080411,
+    "thesis5_enaqt_speedup_vs_classical": 1.362305,
+    "thesis5_enaqt_speedup_vs_unitary": 3.073698,
+    "final_purities_t15": {
+      "eps_0.00": 1.0,
+      "eps_0.05": 0.300519,
+      "eps_0.15": 0.114942,
+      "eps_0.50": 0.10949,
+      "eps_1.00": 0.111114
+    }
+  },
+  "experiment_3_stochastic_resetting": {
+    "figure": "figures/fig3_stochastic_resetting_optimization.png",
+    "c4_unreset_hitting_time_is_inf": true,
+    "c4_optimal_reset_rate": 0.484022,
+    "c4_optimal_mean_hitting_time": 17.767051,
+    "max_renewal_vs_superoperator_diff": 6.288e-13,
+    "max_ode_vs_renewal_diff": 0.003907,
+    "adaptive_resetting_er10": {
+      "fixed": {
+        "subspace_sizes": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "final_target_probability": 0.163221,
+        "peak_target_probability": 0.2,
+        "mean_target_probability": 0.178993
+      },
+      "linear": {
+        "subspace_sizes": [
+          5,
+          5,
+          5,
+          4,
+          4,
+          3,
+          3,
+          2,
+          2,
+          1
+        ],
+        "final_target_probability": 0.280905,
+        "peak_target_probability": 0.5,
+        "mean_target_probability": 0.261412
+      },
+      "exponential": {
+        "subspace_sizes": [
+          5,
+          4,
+          3,
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "final_target_probability": 0.615189,
+        "peak_target_probability": 1.0,
+        "mean_target_probability": 0.436957
+      }
+    }
+  },
+  "experiment_4_spatial_search_and_5node": {
+    "figure": "figures/fig4_spatial_search_scaling.png",
+    "complete_graph_sizes": [
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256
+    ],
+    "quantum_peak_times": [
+      3.141404,
+      4.442616,
+      6.282808,
+      8.885233,
+      12.565616,
+      17.770465,
+      25.131233
+    ],
+    "quantum_peak_probabilities": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "classical_hitting_times": [
+      3.0,
+      7.0,
+      15.0,
+      31.0,
+      63.0,
+      127.0,
+      255.0
+    ],
+    "quantum_scaling_slope": 0.5,
+    "quantum_scaling_prefactor": 1.570702,
+    "classical_scaling_slope": 1.059329,
+    "classical_scaling_prefactor": 0.75316,
+    "thesis_5node_exact_fraction": "79/11",
+    "thesis_5node_exact_mean_hitting_time": 7.18181818,
+    "thesis_5node_mc_walks": 20000,
+    "thesis_5node_mc_sample_mean": 7.2021,
+    "thesis_5node_mc_std_error": 0.040437,
+    "thesis_5node_abs_error": 0.020282
+  }
+}
