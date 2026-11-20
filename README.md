@@ -1,4 +1,4 @@
-# Quantum Walk: Lindblad Open-System Transport & Stochastic Resetting
+# Quantum Stochastic Walks: Lindblad Open-System Transport & Resetting
 
 A quantitative Python 3.12 scientific computing package modeling **classical Markov random walks**, **Continuous-Time Quantum Walks (CTQWs)**, **Quantum Stochastic Walks (QSWs)** via the **GKLS / Lindblad master equation**, and **Poissonian & adaptive variable-dimensionality stochastic resetting** on arbitrary graphs.
 
@@ -94,7 +94,7 @@ In the closed `ER(10, 0.5)` QSW at $t = 15.0$, purity $\operatorname{Tr}(\rho^2)
 ## Architecture
 
 ```text
-quantum_walk/
+quantum-stochastic-walks/
 ├── .github/workflows/ci.yml   # Python 3.11/3.12 CI: ruff, mypy, pytest (>=85% cov)
 ├── figures/                   # Publication-grade 300 DPI PNG outputs
 ├── results/summary.json       # Machine-readable verified experiment metrics

@@ -3,7 +3,7 @@ requires = ["hatchling>=1.21"]
 build-backend = "hatchling.build"
 
 [project]
-name = "quantum-walk"
+name = "quantum-stochastic-walks"
 version = "0.1.0"
 description = "Continuous-time quantum walks, Lindblad open-system transport, and stochastic resetting on graphs."
 readme = "README.md"
