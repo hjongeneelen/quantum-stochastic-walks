@@ -2,7 +2,7 @@
 
 A quantitative Python 3.12 scientific computing package modeling **classical Markov random walks**, **Continuous-Time Quantum Walks (CTQWs)**, **Quantum Stochastic Walks (QSWs)** via the **GKLS / Lindblad master equation**, and **Poissonian & adaptive variable-dimensionality stochastic resetting** on arbitrary graphs.
 
-Originally developed for a TU Delft BSc double-degree Applied Physics & Applied Mathematics thesis, this library replaces ad-hoc scripts with a QuTiP-free, algebraically exact $O(N^2)$ Lindblad solver, analytical Markov & renewal verifiers, strict static typing, and reproducible experiments.
+Originally developed for a bachelor thesis in Applied Mathematics and Applied Physics at TU Delft, this library replaces the original scripts with a QuTiP-free, algebraically exact $O(N^2)$ Lindblad solver, analytical Markov & renewal verifiers, strict static typing, and reproducible experiments.
 
 ---
 
